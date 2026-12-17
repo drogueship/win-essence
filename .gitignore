@@ -1,0 +1,8 @@
+# Built NSIS executables (distribute via GitHub Releases instead of committing binaries)
+dist/
+
+# Runtime / build artifacts
+versions.ini
+*.log
+.DS_Store
+Thumbs.db
