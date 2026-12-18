@@ -1,16 +1,16 @@
 # Win-Essence — Windows Dev Runtime & Android Deps Installers (NSIS)
 
-> **Status: Early Alpha** — Built for personal Windows dev setup workflows and shared as-is. Flags and behavior may change. Always review scripts or test with `/DRYRUN` before running unattended installs/uninstalls.
+Built for personal Windows dev setup workflows.
 
 ## Download Prebuilt Installers
 
-Just want to install without building from source? Grab the latest pre-compiled Windows x64 `.exe` binaries (and `SHA256SUMS.txt`) from [**GitHub Releases**](https://github.com/drogueship/win-essence/releases/latest):
+Just want to install without building NSIS installer from source? Grab the latest pre-compiled Windows x64 `.exe` binaries (and `SHA256SUMS.txt`) from [**GitHub Releases**](https://github.com/drogueship/win-essence/releases/latest):
 
 - **`DevRuntimeInstaller.exe`** — Install PHP 8.3+, Node.js, Python 3.12+, MariaDB, and NSIS
 - **`DevRuntimeUninstaller.exe`** — Partial or full runtime uninstaller + PATH/registry cleanup
 - **`AndroidDepsInstaller.exe`** — Unified Temurin JDK 17/21 + headless Android SDK installer/uninstaller
 
-> **Note:** Because alpha releases are unsigned, Windows SmartScreen will show *"Windows protected your PC"* — click **More info → Run anyway** (or verify against `SHA256SUMS.txt` / compile from source with `.\build.ps1`).
+> **Note:** Because alpha releases are unsigned, the first users will see Windows SmartScreen show *"Windows protected your PC"* — click **More info → Run anyway** (or verify against `SHA256SUMS.txt` / compile from source with `.\build.ps1`).
 
 Windows x64 NSIS installers & uninstallers that dynamically query official release feeds (with a live progress banner) to download, verify, install, and cleanly remove essential Windows development runtimes:
 
